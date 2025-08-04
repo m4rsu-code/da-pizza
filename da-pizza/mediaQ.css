@@ -1,0 +1,345 @@
+/* @media screen and (max-width: 1920px) and (max-height: 979px) {
+    nav{
+        position: fixed; 
+    }
+} */
+
+@media screen and (max-width: 900px) and (min-width: 390px){
+    .menu{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 80%;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        z-index: 100;
+        margin: 0px 0px;
+        background-color: black;
+        overflow-y: hidden;
+        transition: all 0.2s ease-in-out;
+        overflow-y: auto;
+    }
+    .menu .child{
+        color: gray;
+        margin-top: 50px;
+    }
+    .menu li a{
+
+        padding: 10px;
+    }
+    .open-menu, .close-menu{
+        display: block;
+    }
+
+    .open-menu{
+        margin-right: 15px;
+        margin-top: -15px;
+    }
+
+    .close-menu{
+        margin-right: 15px;
+        margin-top: -15px;;
+    }
+    #check:checked ~ .menu{
+        right: 0;
+    }
+    .logo img{
+        width: 150px;
+    }
+}
+
+@media screen and (max-width: 900px) and (min-width: 390px){
+    .srch-men .search-menu{
+        display: none;
+    }
+
+}@media screen and (max-width: 900px) and (min-width: 390px){
+    .menu-container1{
+        width: calc(100vw * 1920/1900);
+        display: inline-flex;
+        justify-content: center;
+        margin-top: calc(100vw * 120/1900);
+        
+    }
+
+    .mini-con3{
+        display: flex;
+        justify-content: center;
+        width: calc(100vw * 576/1900);
+        flex-wrap: wrap;
+        color: #fff;
+        padding: 0;
+        margin: 0;
+    
+    }
+
+    .mini-con3 .card{
+    width: calc(100vw * 500/1900);
+    height: calc(100vw * 600/1900);
+    }
+
+    .mini-con3 .card-title{
+        font-family: 'Poppins', sans-serif;
+        font-size: calc(100vw * 28/1900);
+        display: flex;
+    }
+
+    .mini-con3 .card-text{
+        font-family: 'Poppins', sans-serif;
+        font-size: calc(100vw * 25/1900);
+        display: flex;
+    }
+
+    .mini-con3 .card img{
+        margin-left: 35px;
+        width: calc(100vw * 25/1900);
+        padding-bottom: calc(100vw * 15/1900);
+        transform: scale(1.3);
+    }
+
+    .mini-con3 .btn{
+        width: calc(100vw * 100/1900);
+        margin: calc(100vw * 5/1900);
+        padding: calc(100vw * 5/1900);
+        font-family: 'Poppins', sans-serif;
+        font-size: calc(100vw * 25/1900);
+        text-align: center;
+    }
+
+    .mini-con3{
+        display: flex;
+        justify-content: center;
+        width: calc(100vw * 576/1900);
+        flex-wrap: wrap;
+        color: #fff;
+        padding: 0;
+        margin: 0;
+    
+    }
+
+    .mini-con4 .card{
+    width: calc(100vw * 500/1900);
+    height: calc(100vw * 600/1900);
+    }
+
+    .mini-con4 .card-title{
+        font-family: 'Poppins', sans-serif;
+        font-size: calc(100vw * 28/1900);
+        display: flex;
+    }
+
+    .mini-con4 .card-text{
+        font-family: 'Poppins', sans-serif;
+        font-size: calc(100vw * 25/1900);
+        display: flex;
+    }
+
+    .mini-con4 .card img{
+        margin-left: 35px;
+        width: calc(100vw * 25/1900);
+        padding-bottom: calc(100vw * 15/1900);
+        transform: scale(1.3);
+    }
+
+    .mini-con4 .btn{
+        width: calc(100vw * 100/1900);
+        margin: calc(100vw * 5/1900);
+        padding: calc(100vw * 5/1900);
+        font-family: 'Poppins', sans-serif;
+        font-size: calc(100vw * 25/1900);
+        text-align: center;
+    }
+
+    .mini-con6 .card{
+        width: calc(100vw * 500/1900);
+        height: calc(100vw * 600/1900);
+    }
+
+    .mini-con6 .card{
+        width: calc(100vw * 500/1900);
+        height: calc(100vw * 600/1900);
+        }
+    
+        .mini-con6 .card-title{
+            font-family: 'Poppins', sans-serif;
+            font-size: calc(100vw * 28/1900);
+            display: flex;
+        }
+    
+        .mini-con6 .card-text{
+            font-family: 'Poppins', sans-serif;
+            font-size: calc(100vw * 25/1900);
+            display: flex;
+        }
+    
+        .mini-con6 .card img{
+            margin-left: 35px;
+            width: calc(100vw * 25/1900);
+            padding-bottom: calc(100vw * 15/1900);
+            transform: scale(1.3);
+        }
+    
+        .mini-con6 .btn{
+            width: calc(100vw * 100/1900);
+            margin: calc(100vw * 5/1900);
+            padding: calc(100vw * 5/1900);
+            font-family: 'Poppins', sans-serif;
+            font-size: calc(100vw * 25/1900);
+            text-align: center;
+        }
+    
+        .mini-con6 .card{
+            width: calc(100vw * 500/1900);
+            height: calc(100vw * 600/1900);
+        }
+
+        .mini-con7.card{
+            width: calc(100vw * 500/1900);
+            height: calc(100vw * 600/1900);
+            }
+        
+            .mini-con7 .card-title{
+                font-family: 'Poppins', sans-serif;
+                font-size: calc(100vw * 28/1900);
+                display: flex;
+            }
+        
+            .mini-con7 .card-text{
+                font-family: 'Poppins', sans-serif;
+                font-size: calc(100vw * 25/1900);
+                display: flex;
+            }
+        
+            .mini-con7 .card img{
+                margin-left: 35px;
+                width: calc(100vw * 25/1900);
+                padding-bottom: calc(100vw * 15/1900);
+                transform: scale(1.3);
+            }
+        
+            .mini-con7 .btn{
+                width: calc(100vw * 100/1900);
+                margin: calc(100vw * 5/1900);
+                padding: calc(100vw * 5/1900);
+                font-family: 'Poppins', sans-serif;
+                font-size: calc(100vw * 25/1900);
+                text-align: center;
+            }
+        
+            .mini-con7 .card{
+                width: calc(100vw * 500/1900);
+                height: calc(100vw * 600/1900);
+            }
+
+
+    .menu .drop-menu{
+        position: static;
+        background: none;
+        line-height: 0px;
+        visibility: hidden;
+        padding-left: 20px;
+        width: 100%;
+    
+    }
+    .child .drop-menu a{
+        margin-top: 10px;
+        font-size: 15px;
+        line-height: 0px;
+    }
+
+    .menu li:hover .mega-recipe {
+       
+        visibility: visible;
+        transition: all 0.3s ease;
+    }
+
+    .mega-recipe{
+        position: static;
+        width: 100%;
+        left: 0;
+        opacity: 0;
+        visibility: hidden;
+    }
+    
+    .mega-recipe .content{
+        background: none;
+        flex-direction: column;
+        padding: 20px 20px 0 20px;
+    }
+    .mega-recipe .content .row{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .row .mega-links li a{
+        font-size: 14px;
+        margin-left: 0;
+        padding-left: 0;
+        line-height: 15px;
+    }
+
+    .row header{
+        font-size: 19px;
+        margin-left: 0;
+        padding-left: 0;
+        text-align: left;
+    }
+}
+
+@media screen and (max-width: 900px) and (min-width: 390px){
+    footer{
+        width: calc(100vw * 1920/1900);
+        height: calc(100vw * 750/1900);
+        background-color: #252525;
+        text-align: center;
+    }
+
+    .footer-col{
+        margin-top: calc(100vw * 100/1900);
+        padding: calc(100vw * 0/1900) calc(100vw * 100/1900);
+    }
+
+    footer .semi-footer h4{
+        font-family: 'Poppins', sans-serif;
+        font-size: calc(100vw * 40/1900);
+        font-weight: 600;
+        text-align: center;
+        flex-direction: row;
+        color: #B9B9B9;
+        text-align: center;
+    }
+    .semi-footer .footer-col{
+        font-family: 'Poppins', sans-serif;
+        font-size: calc(100vw * 20/1900);
+        font-weight: 400;
+        color: #B9B9B9;  
+    }
+    .semi-footer .footer-col ul{
+        padding: 0px 0px;
+        list-style-type: none;
+        letter-spacing:  calc(100vw * 5/1900);
+        margin-top: calc(100vw * 50/1900);
+    
+    }
+
+    .cpy p{
+        font-family: 'Poppins', sans-serif;
+        margin-top: calc(100vw *  20/1900);
+        font-size: calc(100vw *  15/1900);
+        font-weight: 500;
+        color: #B9B9B9; 
+        display: inline-flex;
+    }
+    .f-head{
+        width: calc(100vw * 1920/1900);
+        height: calc(100vw * 20/1900);
+        background-color: #F27474;
+        margin-top: 120px;
+    }
+}@media screen and (max-width: 900px) and (min-width: 390px){
+    .con2{
+        display: inline-block;
+    }
+}
